@@ -1,0 +1,31 @@
+{
+  "className": "The Cheat",
+  "classId": 2,
+  "keyStat": "DEX, INT",
+  "description": "A well-rounded cheater and rogue. Masters of stealth, trickery, and exploiting distracted enemies.",
+  "totalAbilities": 25,
+  "coreAbilities": 15,
+  "subclassAbilities": 10,
+  "levelRange": {
+    "min": 1,
+    "max": 20
+  },
+  "typeDistribution": {
+    "ATTACK_DAMAGE_EVOLVING": 7,
+    "BUFF": 7,
+    "CONDITIONAL": 8,
+    "SAVING_THROW": 2,
+    "PASSIVE": 1
+  },
+  "subclasses": [
+    {
+      "id": 20,
+      "name": "Tools of the Scoundrel"
+    },
+    {
+      "id": 21,
+      "name": "Tools of the Silent Blade"
+    }
+  ],
+  "generatedAt": "2026-02-16T00:03:23.790Z"
+}

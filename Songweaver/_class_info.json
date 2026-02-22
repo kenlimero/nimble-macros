@@ -1,0 +1,35 @@
+{
+  "className": "Songweaver",
+  "classId": 9,
+  "keyStat": "WIL, INT",
+  "description": "A magical bard who inspires allies and casts wind spells through music and words.",
+  "totalAbilities": 19,
+  "coreAbilities": 11,
+  "subclassAbilities": 8,
+  "levelRange": {
+    "min": 1,
+    "max": 20
+  },
+  "typeDistribution": {
+    "BUFF": 5,
+    "ATTACK_DAMAGE": 2,
+    "PASSIVE": 4,
+    "RESOURCE_POOL": 1,
+    "HEALING": 1,
+    "CONDITIONAL": 2,
+    "CHOICE": 2,
+    "SUMMON": 1,
+    "MOVEMENT": 1
+  },
+  "subclasses": [
+    {
+      "id": 90,
+      "name": "Herald of Courage"
+    },
+    {
+      "id": 91,
+      "name": "Herald of Snark"
+    }
+  ],
+  "generatedAt": "2026-02-16T00:03:23.791Z"
+}

@@ -1,0 +1,37 @@
+{
+  "className": "Hunter",
+  "classId": 4,
+  "keyStat": "DEX, WIL",
+  "description": "A tracker and stalker who marks quarry and gains power through the thrill of the hunt.",
+  "totalAbilities": 38,
+  "coreAbilities": 16,
+  "subclassAbilities": 22,
+  "levelRange": {
+    "min": 1,
+    "max": 20
+  },
+  "typeDistribution": {
+    "BUFF": 11,
+    "CONDITIONAL": 9,
+    "CHOICE": 1,
+    "SUMMON": 4,
+    "PASSIVE": 6,
+    "ATTACK_DAMAGE": 5,
+    "HEALING": 2
+  },
+  "subclasses": [
+    {
+      "id": 40,
+      "name": "Keeper of the Shadowpath"
+    },
+    {
+      "id": 41,
+      "name": "Keeper of the Wild Heart"
+    },
+    {
+      "id": 42,
+      "name": "Beastmaster"
+    }
+  ],
+  "generatedAt": "2026-02-16T00:03:23.790Z"
+}

@@ -1,0 +1,32 @@
+{
+  "className": "Stormshifter",
+  "classId": 10,
+  "keyStat": "WIL, DEX",
+  "description": "A druid who shapeshifts into beasts and commands lightning and wind magic.",
+  "totalAbilities": 26,
+  "coreAbilities": 12,
+  "subclassAbilities": 14,
+  "levelRange": {
+    "min": 1,
+    "max": 20
+  },
+  "typeDistribution": {
+    "BUFF": 2,
+    "PASSIVE": 10,
+    "RESOURCE_POOL": 1,
+    "CONDITIONAL": 7,
+    "CHOICE": 3,
+    "SPELL_WITH_MANA": 3
+  },
+  "subclasses": [
+    {
+      "id": 100,
+      "name": "Circle of Fang & Claw"
+    },
+    {
+      "id": 101,
+      "name": "Circle of Sky & Storm"
+    }
+  ],
+  "generatedAt": "2026-02-16T00:03:23.791Z"
+}

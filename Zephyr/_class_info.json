@@ -1,0 +1,33 @@
+{
+  "className": "Zephyr",
+  "classId": 11,
+  "keyStat": "DEX, STR",
+  "description": "A martial artist who relies on speed, unarmed combat, and bursts of movement.",
+  "totalAbilities": 23,
+  "coreAbilities": 15,
+  "subclassAbilities": 8,
+  "levelRange": {
+    "min": 1,
+    "max": 20
+  },
+  "typeDistribution": {
+    "CONDITIONAL": 7,
+    "ATTACK_DAMAGE": 1,
+    "BUFF": 4,
+    "PASSIVE": 8,
+    "CHOICE": 1,
+    "HEALING": 1,
+    "SAVING_THROW": 1
+  },
+  "subclasses": [
+    {
+      "id": 110,
+      "name": "Way of Flame"
+    },
+    {
+      "id": 111,
+      "name": "Way of Pain"
+    }
+  ],
+  "generatedAt": "2026-02-16T00:03:23.791Z"
+}

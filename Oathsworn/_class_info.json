@@ -1,0 +1,38 @@
+{
+  "className": "Oathsworn",
+  "classId": 6,
+  "keyStat": "STR, WIL",
+  "description": "A holy warrior who channels radiant power through sacred oaths and judgment.",
+  "totalAbilities": 29,
+  "coreAbilities": 13,
+  "subclassAbilities": 16,
+  "levelRange": {
+    "min": 1,
+    "max": 20
+  },
+  "typeDistribution": {
+    "RESOURCE_POOL": 2,
+    "DICE_POOL_EVOLVING": 7,
+    "BUFF": 5,
+    "SPELL_WITH_MANA": 1,
+    "PASSIVE": 2,
+    "CONDITIONAL": 5,
+    "HEALING": 2,
+    "DICE_POOL": 5
+  },
+  "subclasses": [
+    {
+      "id": 60,
+      "name": "Oath of Refuge"
+    },
+    {
+      "id": 61,
+      "name": "Oath of Vengeance"
+    },
+    {
+      "id": 62,
+      "name": "Oathbreaker"
+    }
+  ],
+  "generatedAt": "2026-02-16T00:03:23.790Z"
+}

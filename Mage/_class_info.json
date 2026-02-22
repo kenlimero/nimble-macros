@@ -1,0 +1,32 @@
+{
+  "className": "Mage",
+  "classId": 5,
+  "keyStat": "INT, WIL",
+  "description": "A master of elemental magic wielding Fire, Ice, and Lightning spells.",
+  "totalAbilities": 20,
+  "coreAbilities": 9,
+  "subclassAbilities": 11,
+  "levelRange": {
+    "min": 1,
+    "max": 20
+  },
+  "typeDistribution": {
+    "PASSIVE": 6,
+    "RESOURCE_POOL": 1,
+    "BUFF": 3,
+    "CONDITIONAL": 7,
+    "SAVING_THROW": 1,
+    "ATTACK_DAMAGE_EVOLVING": 2
+  },
+  "subclasses": [
+    {
+      "id": 50,
+      "name": "Invoker of Chaos"
+    },
+    {
+      "id": 51,
+      "name": "Invoker of Control"
+    }
+  ],
+  "generatedAt": "2026-02-16T00:03:23.790Z"
+}

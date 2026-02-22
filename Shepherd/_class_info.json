@@ -1,0 +1,33 @@
+{
+  "className": "Shepherd",
+  "classId": 8,
+  "keyStat": "WIL, STR",
+  "description": "A keeper of life and death who wields both radiant and necrotic magic with a spirit companion.",
+  "totalAbilities": 18,
+  "coreAbilities": 8,
+  "subclassAbilities": 10,
+  "levelRange": {
+    "min": 1,
+    "max": 20
+  },
+  "typeDistribution": {
+    "PASSIVE": 4,
+    "HEALING": 6,
+    "RESOURCE_POOL": 1,
+    "CHOICE": 2,
+    "CONDITIONAL": 3,
+    "SAVING_THROW": 1,
+    "BUFF": 1
+  },
+  "subclasses": [
+    {
+      "id": 80,
+      "name": "Luminary of Malice"
+    },
+    {
+      "id": 81,
+      "name": "Luminary of Mercy"
+    }
+  ],
+  "generatedAt": "2026-02-16T00:03:23.790Z"
+}

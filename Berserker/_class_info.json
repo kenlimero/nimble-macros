@@ -1,0 +1,33 @@
+{
+  "className": "Berserker",
+  "classId": 1,
+  "keyStat": "STR, DEX",
+  "description": "Wrath and Ruin. The Berserker is destruction. He knows not fatigue nor caution—both surely driven away from him in a relentless fury.",
+  "totalAbilities": 23,
+  "coreAbilities": 13,
+  "subclassAbilities": 10,
+  "levelRange": {
+    "min": 1,
+    "max": 20
+  },
+  "typeDistribution": {
+    "DICE_POOL_EVOLVING": 7,
+    "DICE_POOL": 5,
+    "BUFF": 1,
+    "HEALING": 1,
+    "CONDITIONAL": 7,
+    "SAVING_THROW": 1,
+    "PASSIVE": 1
+  },
+  "subclasses": [
+    {
+      "id": 10,
+      "name": "Path of the Mountainheart"
+    },
+    {
+      "id": 11,
+      "name": "Path of the Red Mist"
+    }
+  ],
+  "generatedAt": "2026-02-16T00:03:23.781Z"
+}
